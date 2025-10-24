@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Medical Info Lookup</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f5f7fa;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #34495e;
+        }
+
+        form {
+            margin-bottom: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            position: relative;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            width: 300px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background-color: #3498db;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 400px;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .card p {
+            margin: 8px 0;
+        }
+
+        .source {
+            font-style: italic;
+            color: #7f8c8d;
+            margin-top: 10px;
+        }
+
+        .error {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Autocomplete dropdown */
+        .autocomplete-items {
+            position: absolute;
+            border: 1px solid #ccc;
+            z-index: 99;
+            top: 45px;
+            left: 0;
+            right: 0;
+            background: white;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .autocomplete-items div {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .autocomplete-items div:hover {
+            background-color: #e9e9e9;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>💊 Medical Info Lookup</h1>
+    <form method="POST" autocomplete="off">
+        <input id="drug_input" type="text" name="drug_name" placeholder="Enter tablet or brand name..." required>
+        <div id="autocomplete-list" class="autocomplete-items"></div>
+        <button type="submit">Search</button>
+    </form>
+
+    {% if result %}
+    <div class="card">
+        {% if result.error %}
+        <p class="error">{{ result.error }}</p>
+        {% else %}
+        <p><strong>Brand Name:</strong> {{ result.brand_name }}</p>
+        <p><strong>Indication:</strong> {{ result.indication }}</p>
+        <p><strong>Dosage:</strong> {{ result.dosage }}</p>
+        <p><strong>Timing:</strong> {{ result.timing }}</p>
+        <p class="source">Source: {{ result.source }}</p>
+        {% endif %}
+    </div>
+    {% endif %}
+
+    <script>
+        // Safely pass Flask variable to JS
+        const allDrugs = JSON.parse('{{ all_drugs | tojson | safe }}');
+        const input = document.getElementById("drug_input");
+        const list = document.getElementById("autocomplete-list");
+
+        input.addEventListener("input", function () {
+            const val = this.value.toLowerCase();
+            list.innerHTML = "";
+            if (!val) return;
+            const suggestions = allDrugs.filter(d => d.toLowerCase().includes(val)).slice(0, 10);
+            suggestions.forEach(s => {
+                const item = document.createElement("div");
+                item.textContent = s;
+                item.addEventListener("click", () => {
+                    input.value = s;
+                    list.innerHTML = "";
+                });
+                list.appendChild(item);
+            });
+        });
+
+        document.addEventListener("click", function (e) {
+            if (e.target != input) list.innerHTML = "";
+        });
+    </script>
+</body>
+
+</html>

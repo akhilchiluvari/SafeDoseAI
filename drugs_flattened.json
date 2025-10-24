@@ -1,0 +1,791 @@
+{
+    "aspirin": {
+        "brand_name": [
+            "Disprin",
+            "Ecosprin"
+        ],
+        "indication": "Pain relief and cardiovascular protection",
+        "dosage": "75mg",
+        "timing": "Morning, after food"
+    },
+    "disprin": {
+        "brand_name": [
+            "Disprin",
+            "Ecosprin"
+        ],
+        "indication": "Pain relief and cardiovascular protection",
+        "dosage": "75mg",
+        "timing": "Morning, after food"
+    },
+    "ecosprin": {
+        "brand_name": [
+            "Disprin",
+            "Ecosprin"
+        ],
+        "indication": "Pain relief and cardiovascular protection",
+        "dosage": "75mg",
+        "timing": "Morning, after food"
+    },
+    "amoxicillin": {
+        "brand_name": [
+            "Amox",
+            "Mox 500"
+        ],
+        "indication": "Broad-spectrum antibiotic",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "amox": {
+        "brand_name": [
+            "Amox",
+            "Mox 500"
+        ],
+        "indication": "Broad-spectrum antibiotic",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "mox 500": {
+        "brand_name": [
+            "Amox",
+            "Mox 500"
+        ],
+        "indication": "Broad-spectrum antibiotic",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "azithromycin": {
+        "brand_name": [
+            "Zithromax",
+            "Azithral"
+        ],
+        "indication": "Respiratory infections",
+        "dosage": "500mg",
+        "timing": "Morning, before food"
+    },
+    "zithromax": {
+        "brand_name": [
+            "Zithromax",
+            "Azithral"
+        ],
+        "indication": "Respiratory infections",
+        "dosage": "500mg",
+        "timing": "Morning, before food"
+    },
+    "azithral": {
+        "brand_name": [
+            "Zithromax",
+            "Azithral"
+        ],
+        "indication": "Respiratory infections",
+        "dosage": "500mg",
+        "timing": "Morning, before food"
+    },
+    "pantoprazole": {
+        "brand_name": [
+            "Pantocid",
+            "Pantopraz"
+        ],
+        "indication": "Acid reflux and heartburn",
+        "dosage": "40mg",
+        "timing": "Morning, before food"
+    },
+    "pantocid": {
+        "brand_name": [
+            "Pantocid",
+            "Pantopraz"
+        ],
+        "indication": "Acid reflux and heartburn",
+        "dosage": "40mg",
+        "timing": "Morning, before food"
+    },
+    "pantopraz": {
+        "brand_name": [
+            "Pantocid",
+            "Pantopraz"
+        ],
+        "indication": "Acid reflux and heartburn",
+        "dosage": "40mg",
+        "timing": "Morning, before food"
+    },
+    "omeprazole": {
+        "brand_name": [
+            "Omez",
+            "Losec"
+        ],
+        "indication": "Acid-related disorders",
+        "dosage": "20mg",
+        "timing": "Morning, before food"
+    },
+    "omez": {
+        "brand_name": [
+            "Omez",
+            "Losec"
+        ],
+        "indication": "Acid-related disorders",
+        "dosage": "20mg",
+        "timing": "Morning, before food"
+    },
+    "losec": {
+        "brand_name": [
+            "Omez",
+            "Losec"
+        ],
+        "indication": "Acid-related disorders",
+        "dosage": "20mg",
+        "timing": "Morning, before food"
+    },
+    "metformin": {
+        "brand_name": [
+            "Glucophage",
+            "Glycomet"
+        ],
+        "indication": "Type 2 diabetes",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "glucophage": {
+        "brand_name": [
+            "Glucophage",
+            "Glycomet"
+        ],
+        "indication": "Type 2 diabetes",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "glycomet": {
+        "brand_name": [
+            "Glucophage",
+            "Glycomet"
+        ],
+        "indication": "Type 2 diabetes",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "glimepiride": {
+        "brand_name": [
+            "Amaryl",
+            "Glimep"
+        ],
+        "indication": "Type 2 diabetes",
+        "dosage": "1mg",
+        "timing": "Morning, before food"
+    },
+    "amaryl": {
+        "brand_name": [
+            "Amaryl",
+            "Glimep"
+        ],
+        "indication": "Type 2 diabetes",
+        "dosage": "1mg",
+        "timing": "Morning, before food"
+    },
+    "glimep": {
+        "brand_name": [
+            "Amaryl",
+            "Glimep"
+        ],
+        "indication": "Type 2 diabetes",
+        "dosage": "1mg",
+        "timing": "Morning, before food"
+    },
+    "cetirizine": {
+        "brand_name": [
+            "Zyrtec",
+            "Cetzine"
+        ],
+        "indication": "Allergies",
+        "dosage": "10mg",
+        "timing": "Morning, after food"
+    },
+    "zyrtec": {
+        "brand_name": [
+            "Zyrtec",
+            "Cetzine"
+        ],
+        "indication": "Allergies",
+        "dosage": "10mg",
+        "timing": "Morning, after food"
+    },
+    "cetzine": {
+        "brand_name": [
+            "Zyrtec",
+            "Cetzine"
+        ],
+        "indication": "Allergies",
+        "dosage": "10mg",
+        "timing": "Morning, after food"
+    },
+    "loratadine": {
+        "brand_name": [
+            "Claritin",
+            "Lorfast"
+        ],
+        "indication": "Allergies",
+        "dosage": "10mg",
+        "timing": "Morning, after food"
+    },
+    "claritin": {
+        "brand_name": [
+            "Claritin",
+            "Lorfast"
+        ],
+        "indication": "Allergies",
+        "dosage": "10mg",
+        "timing": "Morning, after food"
+    },
+    "lorfast": {
+        "brand_name": [
+            "Claritin",
+            "Lorfast"
+        ],
+        "indication": "Allergies",
+        "dosage": "10mg",
+        "timing": "Morning, after food"
+    },
+    "fexofenadine": {
+        "brand_name": [
+            "Allegra"
+        ],
+        "indication": "Allergies",
+        "dosage": "120mg",
+        "timing": "Morning, after food"
+    },
+    "allegra": {
+        "brand_name": [
+            "Allegra"
+        ],
+        "indication": "Allergies",
+        "dosage": "120mg",
+        "timing": "Morning, after food"
+    },
+    "doxycycline": {
+        "brand_name": [
+            "Doxy 100",
+            "Vibra-Tabs"
+        ],
+        "indication": "Antibiotic for various infections",
+        "dosage": "100mg",
+        "timing": "Morning, before food"
+    },
+    "doxy 100": {
+        "brand_name": [
+            "Doxy 100",
+            "Vibra-Tabs"
+        ],
+        "indication": "Antibiotic for various infections",
+        "dosage": "100mg",
+        "timing": "Morning, before food"
+    },
+    "vibra-tabs": {
+        "brand_name": [
+            "Doxy 100",
+            "Vibra-Tabs"
+        ],
+        "indication": "Antibiotic for various infections",
+        "dosage": "100mg",
+        "timing": "Morning, before food"
+    },
+    "ciprofloxacin": {
+        "brand_name": [
+            "Cifran",
+            "Ciplox"
+        ],
+        "indication": "Antibiotic for urinary tract infections",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "cifran": {
+        "brand_name": [
+            "Cifran",
+            "Ciplox"
+        ],
+        "indication": "Antibiotic for urinary tract infections",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "ciplox": {
+        "brand_name": [
+            "Cifran",
+            "Ciplox"
+        ],
+        "indication": "Antibiotic for urinary tract infections",
+        "dosage": "500mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "clopidogrel": {
+        "brand_name": [
+            "Plavix",
+            "Clopilet"
+        ],
+        "indication": "Antiplatelet for cardiovascular protection",
+        "dosage": "75mg",
+        "timing": "Morning, after food"
+    },
+    "plavix": {
+        "brand_name": [
+            "Plavix",
+            "Clopilet"
+        ],
+        "indication": "Antiplatelet for cardiovascular protection",
+        "dosage": "75mg",
+        "timing": "Morning, after food"
+    },
+    "clopilet": {
+        "brand_name": [
+            "Plavix",
+            "Clopilet"
+        ],
+        "indication": "Antiplatelet for cardiovascular protection",
+        "dosage": "75mg",
+        "timing": "Morning, after food"
+    },
+    "atorvastatin": {
+        "brand_name": [
+            "Lipitor",
+            "Atorlip"
+        ],
+        "indication": "Cholesterol reduction, heart disease prevention",
+        "dosage": "10mg",
+        "timing": "Evening, after food"
+    },
+    "lipitor": {
+        "brand_name": [
+            "Lipitor",
+            "Atorlip"
+        ],
+        "indication": "Cholesterol reduction, heart disease prevention",
+        "dosage": "10mg",
+        "timing": "Evening, after food"
+    },
+    "atorlip": {
+        "brand_name": [
+            "Lipitor",
+            "Atorlip"
+        ],
+        "indication": "Cholesterol reduction, heart disease prevention",
+        "dosage": "10mg",
+        "timing": "Evening, after food"
+    },
+    "ramipril": {
+        "brand_name": [
+            "Altace",
+            "Ramace"
+        ],
+        "indication": "ACE inhibitor for hypertension",
+        "dosage": "5mg",
+        "timing": "Morning, after food"
+    },
+    "altace": {
+        "brand_name": [
+            "Altace",
+            "Ramace"
+        ],
+        "indication": "ACE inhibitor for hypertension",
+        "dosage": "5mg",
+        "timing": "Morning, after food"
+    },
+    "ramace": {
+        "brand_name": [
+            "Altace",
+            "Ramace"
+        ],
+        "indication": "ACE inhibitor for hypertension",
+        "dosage": "5mg",
+        "timing": "Morning, after food"
+    },
+    "amlodipine": {
+        "brand_name": [
+            "Norvasc",
+            "Amcard"
+        ],
+        "indication": "Calcium channel blocker for hypertension",
+        "dosage": "5mg",
+        "timing": "Morning, after food"
+    },
+    "norvasc": {
+        "brand_name": [
+            "Norvasc",
+            "Amcard"
+        ],
+        "indication": "Calcium channel blocker for hypertension",
+        "dosage": "5mg",
+        "timing": "Morning, after food"
+    },
+    "amcard": {
+        "brand_name": [
+            "Norvasc",
+            "Amcard"
+        ],
+        "indication": "Calcium channel blocker for hypertension",
+        "dosage": "5mg",
+        "timing": "Morning, after food"
+    },
+    "salbutamol": {
+        "brand_name": [
+            "Ventolin",
+            "Asthalin"
+        ],
+        "indication": "Bronchodilator for asthma",
+        "dosage": "100mcg",
+        "timing": "As needed"
+    },
+    "ventolin": {
+        "brand_name": [
+            "Ventolin",
+            "Asthalin"
+        ],
+        "indication": "Bronchodilator for asthma",
+        "dosage": "100mcg",
+        "timing": "As needed"
+    },
+    "asthalin": {
+        "brand_name": [
+            "Ventolin",
+            "Asthalin"
+        ],
+        "indication": "Bronchodilator for asthma",
+        "dosage": "100mcg",
+        "timing": "As needed"
+    },
+    "montelukast": {
+        "brand_name": [
+            "Singulair"
+        ],
+        "indication": "Leukotriene receptor antagonist for asthma and allergies",
+        "dosage": "10mg",
+        "timing": "Evening, after food"
+    },
+    "singulair": {
+        "brand_name": [
+            "Singulair"
+        ],
+        "indication": "Leukotriene receptor antagonist for asthma and allergies",
+        "dosage": "10mg",
+        "timing": "Evening, after food"
+    },
+    "paracetamol": {
+        "brand_name": [
+            "Crocin",
+            "Calpol",
+            "Dolo-650",
+            "Saridon"
+        ],
+        "indication": "Fever and mild pain relief",
+        "dosage": "500mg / 650mg",
+        "timing": "Every 6-8 hours as needed, after food"
+    },
+    "crocin": {
+        "brand_name": [
+            "Crocin",
+            "Calpol",
+            "Dolo-650",
+            "Saridon"
+        ],
+        "indication": "Fever and mild pain relief",
+        "dosage": "500mg / 650mg",
+        "timing": "Every 6-8 hours as needed, after food"
+    },
+    "calpol": {
+        "brand_name": [
+            "Crocin",
+            "Calpol",
+            "Dolo-650",
+            "Saridon"
+        ],
+        "indication": "Fever and mild pain relief",
+        "dosage": "500mg / 650mg",
+        "timing": "Every 6-8 hours as needed, after food"
+    },
+    "dolo-650": {
+        "brand_name": [
+            "Crocin",
+            "Calpol",
+            "Dolo-650",
+            "Saridon"
+        ],
+        "indication": "Fever and mild pain relief",
+        "dosage": "500mg / 650mg",
+        "timing": "Every 6-8 hours as needed, after food"
+    },
+    "saridon": {
+        "brand_name": [
+            "Crocin",
+            "Calpol",
+            "Dolo-650",
+            "Saridon"
+        ],
+        "indication": "Fever and mild pain relief",
+        "dosage": "500mg / 650mg",
+        "timing": "Every 6-8 hours as needed, after food"
+    },
+    "ibuprofen": {
+        "brand_name": [
+            "Brufen",
+            "Ibugesic"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "400mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "brufen": {
+        "brand_name": [
+            "Brufen",
+            "Ibugesic"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "400mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "ibugesic": {
+        "brand_name": [
+            "Brufen",
+            "Ibugesic"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "400mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "diclofenac": {
+        "brand_name": [
+            "Voveran",
+            "Diclomol"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "50mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "voveran": {
+        "brand_name": [
+            "Voveran",
+            "Diclomol"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "50mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "diclomol": {
+        "brand_name": [
+            "Voveran",
+            "Diclomol"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "50mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "aceclofenac": {
+        "brand_name": [
+            "Zerodol",
+            "Hifenac"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "100mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "zerodol": {
+        "brand_name": [
+            "Zerodol",
+            "Hifenac"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "100mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "hifenac": {
+        "brand_name": [
+            "Zerodol",
+            "Hifenac"
+        ],
+        "indication": "Pain and inflammation",
+        "dosage": "100mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "gabapentin": {
+        "brand_name": [
+            "Gabapin",
+            "Neurontin"
+        ],
+        "indication": "Neuropathic pain, seizures",
+        "dosage": "300mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "gabapin": {
+        "brand_name": [
+            "Gabapin",
+            "Neurontin"
+        ],
+        "indication": "Neuropathic pain, seizures",
+        "dosage": "300mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "neurontin": {
+        "brand_name": [
+            "Gabapin",
+            "Neurontin"
+        ],
+        "indication": "Neuropathic pain, seizures",
+        "dosage": "300mg",
+        "timing": "Morning/Evening, after food"
+    },
+    "dextromethorphan+syrup": {
+        "brand_name": [
+            "Benadryl Cough Syrup",
+            "Delsym"
+        ],
+        "indication": "Dry cough relief",
+        "dosage": "5ml",
+        "timing": "Night, after food"
+    },
+    "benadryl cough syrup": {
+        "brand_name": [
+            "Benadryl Cough Syrup",
+            "Delsym"
+        ],
+        "indication": "Dry cough relief",
+        "dosage": "5ml",
+        "timing": "Night, after food"
+    },
+    "delsym": {
+        "brand_name": [
+            "Benadryl Cough Syrup",
+            "Delsym"
+        ],
+        "indication": "Dry cough relief",
+        "dosage": "5ml",
+        "timing": "Night, after food"
+    },
+    "ambroxol+syrup": {
+        "brand_name": [
+            "Mucosolvan",
+            "Ambrolex Syrup"
+        ],
+        "indication": "Cough and chest congestion",
+        "dosage": "5ml",
+        "timing": "Morning/Evening, after food"
+    },
+    "mucosolvan": {
+        "brand_name": [
+            "Mucosolvan",
+            "Ambrolex Syrup"
+        ],
+        "indication": "Cough and chest congestion",
+        "dosage": "5ml",
+        "timing": "Morning/Evening, after food"
+    },
+    "ambrolex syrup": {
+        "brand_name": [
+            "Mucosolvan",
+            "Ambrolex Syrup"
+        ],
+        "indication": "Cough and chest congestion",
+        "dosage": "5ml",
+        "timing": "Morning/Evening, after food"
+    },
+    "guaifenesin+syrup": {
+        "brand_name": [
+            "Benadryl Expectorant",
+            "Guaiphen Syrup"
+        ],
+        "indication": "Chesty cough, expectorant",
+        "dosage": "5ml",
+        "timing": "Morning/Evening, after food"
+    },
+    "benadryl expectorant": {
+        "brand_name": [
+            "Benadryl Expectorant",
+            "Guaiphen Syrup"
+        ],
+        "indication": "Chesty cough, expectorant",
+        "dosage": "5ml",
+        "timing": "Morning/Evening, after food"
+    },
+    "guaiphen syrup": {
+        "brand_name": [
+            "Benadryl Expectorant",
+            "Guaiphen Syrup"
+        ],
+        "indication": "Chesty cough, expectorant",
+        "dosage": "5ml",
+        "timing": "Morning/Evening, after food"
+    },
+    "ranitidine": {
+        "brand_name": [
+            "Zantac",
+            "Ranit"
+        ],
+        "indication": "Acid reflux / heartburn",
+        "dosage": "150mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "zantac": {
+        "brand_name": [
+            "Zantac",
+            "Ranit"
+        ],
+        "indication": "Acid reflux / heartburn",
+        "dosage": "150mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "ranit": {
+        "brand_name": [
+            "Zantac",
+            "Ranit"
+        ],
+        "indication": "Acid reflux / heartburn",
+        "dosage": "150mg",
+        "timing": "Morning/Evening, before food"
+    },
+    "vitamin_c": {
+        "brand_name": [
+            "Cevit",
+            "Redoxon"
+        ],
+        "indication": "Vitamin C supplementation",
+        "dosage": "500mg",
+        "timing": "Morning, after food"
+    },
+    "cevit": {
+        "brand_name": [
+            "Cevit",
+            "Redoxon"
+        ],
+        "indication": "Vitamin C supplementation",
+        "dosage": "500mg",
+        "timing": "Morning, after food"
+    },
+    "redoxon": {
+        "brand_name": [
+            "Cevit",
+            "Redoxon"
+        ],
+        "indication": "Vitamin C supplementation",
+        "dosage": "500mg",
+        "timing": "Morning, after food"
+    },
+    "vitamin_d3": {
+        "brand_name": [
+            "Calcirol",
+            "Cholecalciferol"
+        ],
+        "indication": "Vitamin D deficiency",
+        "dosage": "60,000 IU (weekly)",
+        "timing": "Once a week, after food"
+    },
+    "calcirol": {
+        "brand_name": [
+            "Calcirol",
+            "Cholecalciferol"
+        ],
+        "indication": "Vitamin D deficiency",
+        "dosage": "60,000 IU (weekly)",
+        "timing": "Once a week, after food"
+    },
+    "cholecalciferol": {
+        "brand_name": [
+            "Calcirol",
+            "Cholecalciferol"
+        ],
+        "indication": "Vitamin D deficiency",
+        "dosage": "60,000 IU (weekly)",
+        "timing": "Once a week, after food"
+    }
+}
